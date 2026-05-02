@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Megamania Remake</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <div id="top-bar">
+                <div id="score">SCORE: 0</div>
+                <div id="level">LEVEL: 1</div>
+            </div>
+            <div id="screens">
+                <div id="start-screen" class="screen active">
+                    <h1>MEGAMANIA</h1>
+                    <p>PC: Setas/A D para mover, Espaço para atirar</p>
+                    <p>Mobile: Toque nas laterais/botões</p>
+                    <button id="start-btn">INICIAR JOGO</button>
+                </div>
+                <div id="game-over-screen" class="screen">
+                    <h1>GAME OVER</h1>
+                    <p id="final-score">SCORE: 0</p>
+                    <button id="restart-btn">REINICIAR</button>
+                </div>
+            </div>
+            <div id="bottom-bar">
+                <div id="energy-bar-container">
+                    <div id="energy-bar"></div>
+                </div>
+                <div id="lives">VIDAS: 3</div>
+            </div>
+            <!-- Mobile Controls -->
+            <div id="mobile-controls">
+                <button id="btn-left">◀</button>
+                <button id="btn-shoot">◉</button>
+                <button id="btn-right">▶</button>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="js/assets.js"></script>
+    <script src="js/entities.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
